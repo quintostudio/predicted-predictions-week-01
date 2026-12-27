@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local runtime state, audit logs, and secrets (NEVER commit)
+.env
+.env.*
+*.log
+.state_*.json
+.state_*.tmp
+.audit_*.jsonl
+tmp/
+out/
